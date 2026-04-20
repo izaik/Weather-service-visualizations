@@ -17,7 +17,7 @@ with open(filename) as f:
         highs.append(high)
 
 # Plot the high temperatures
-plt.style.use('seaborn')
+plt.style.use('seaborn-v0_8')
 fig, ax = plt.subplots()
 ax.plot(dates, highs, c='red')
 
